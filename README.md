@@ -1,62 +1,45 @@
 # Financial Health Dashboard
 
-## overview
+A Power BI report comparing 12 public companies from 2009 to 2023 on profitability, stability, cash flow and a revenue forecast.
 
-a financial analysis dashboard built with power bi to evaluate company financial performance, profitability, financial stability, cash flow, shareholder equity, and revenue forecasting.
+![Financial health summary](Dashboard1.jpg)
+![Position, cash flow and forecast](Dashboard2.jpg)
 
-## key metrics
+## Key figures
 
-- revenue: 12.21m
-- average roe: 12.43%
-- average roa: 7.78%
-- ebitda: 3.25m
-- net income: 1.98m
-- profit margin: 16.2%
+Amounts in the source file are in millions of US dollars, so 12.21M on the dashboard means $12.21 trillion.
 
-## dashboard sections
+| Metric | Value |
+| --- | --- |
+| Combined revenue | $12.21 trillion |
+| Combined net income | $1.98 trillion |
+| Combined EBITDA | $3.25 trillion |
+| Net margin | 16.2% |
+| Average ROE | 12.43% |
+| Average ROA | 7.78% |
 
-### financial health summary
+## What the data says
 
-- profit margin trend
-- revenue and net income trend
-- companies profit comparison
-- revenue, gross profit, and net income comparison
+* **Three companies keep 77% of the profit:** Apple 34.4%, Microsoft 24.4% and Google 17.8%.
+* **Amazon grew the most and kept the least:** revenue up 21 times from 2009 to 2022, with a 3.1% net margin over the period and a $2.7B loss in 2022.
+* **Combined revenue grew about four times,** from $392B in 2009 to $1.64T in 2022.
+* **Google had the strongest equity in 2022** at $256B, ahead of Microsoft ($167B) and Amazon ($146B).
 
-### financial position, cash flow & forecasting
+## Reading the charts correctly
 
-- financial stability analysis
-- shareholder equity by company
-- cash flow comparison by company
-- revenue forecast
+* 2023 holds only Microsoft and Nvidia, so the fall in that year is not real. The forecast starts from that point and should be read as a demonstration of the method.
+* The profit margin trend adds up company margins, so it shows direction and not a percentage.
+* Shareholder equity by company is summed over all years.
 
-## key insights
+## Companies
 
-- revenue reached 12.21m with a net income of 1.98m.
-- the average roe is 12.43%, while the average roa is 7.78%.
-- aapl has the highest displayed company profit at approximately 0.68m.
-- goog has the highest displayed shareholder equity at approximately 1.92m.
-- the dashboard compares operating, investing, and financing cash flows across companies.
-- revenue forecasting extends the analysis beyond historical performance and provides a projected future trend.
+Apple, Microsoft, Google, Amazon, Nvidia, Intel, PayPal, McDonald's, Barclays (BCS), AIG, PG&E (PCG), Sears Holdings (SHLDQ)
 
-## companies analyzed
+## Files
 
-- aapl
-- msft
-- goog
-- intc
-- amzn
-- mcd
-- aig
-- bcs
-- nvda
-- pypl
-- pcg
-- shldq
+* `financial analysis.pbix`: the Power BI report
+* `dataset.xlsx`: yearly statements by company
 
-## tools
+## Tools
 
-- power bi
-- financial data analysis
-- data visualization
-- forecasting
-- interactive dashboard
+Power BI, Power Query, DAX, data modeling
