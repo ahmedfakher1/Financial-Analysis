@@ -42,4 +42,4 @@ Apple, Microsoft, Google, Amazon, Nvidia, Intel, PayPal, McDonald's, Barclays (B
 
 ## Tools
 
-Power BI, Power Query, DAX, data modeling
+Power BI, Power Query, DAX
